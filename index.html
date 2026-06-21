@@ -1,0 +1,2718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajeshwari Devi Ramshubhagh Singh P.G. College, Kurmipatti</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Official website of Rajeshwari Devi Ramshubhagh Singh P.G. College, Kurmipatti, Uttar Pradesh. Affiliated to DDU Gorakhpur University. Offering high-quality higher education in B.A., B.Sc., B.Com., and Post Graduate programs in a disciplined and empowering environment.">
+  <meta name="keywords" content="Rajeshwari Devi College, P.G. College Kurmipatti, DDU Gorakhpur University, College in Kurmi Patti, Uttar Pradesh higher education, B.A. B.Sc. B.Com. college, girls education Uttar Pradesh">
+  <meta name="author" content="Rajeshwari Devi Ramshubhagh Singh P.G. College">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    /* ==========================================================================
+       RESET & BASE STYLES
+       ========================================================================== */
+    :root {
+      --primary: #0A1128;       /* Deep space navy */
+      --secondary: #1C2541;     /* Slate navy */
+      --accent: #C5A880;        /* Academic Gold */
+      --accent-hover: #E6C594;  /* Lighter Gold on Hover */
+      --neutral-light: #F8F9FA; /* Off-white background */
+      --neutral-dark: #1E293B;  /* Deep charcoal for body text */
+      --neutral-gray: #64748B;  /* Slate gray for secondary text */
+      --white: #FFFFFF;
+      --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+      --shadow-md: 0 8px 30px rgba(0,0,0,0.08);
+      --shadow-lg: 0 20px 40px rgba(0,0,0,0.12);
+      --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--white);
+      color: var(--neutral-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Scroll progress bar */
+    #scroll-indicator {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      background-color: var(--accent);
+      width: 0%;
+      z-index: 1000;
+      transition: width 0.1s ease-out;
+    }
+
+    /* Selection Color */
+    ::selection {
+      background-color: var(--accent);
+      color: var(--primary);
+    }
+
+    /* ==========================================================================
+       TYPOGRAPHY
+       ========================================================================== */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--primary);
+    }
+
+    p {
+      font-family: var(--font-sans);
+      color: var(--neutral-gray);
+      font-size: 1rem;
+      font-weight: 400;
+    }
+
+    .section-tag {
+      font-family: var(--font-sans);
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      color: var(--accent);
+      display: inline-block;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: 2.75rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2.25rem;
+      }
+    }
+
+    /* ==========================================================================
+       SCROLL-TRIGGERED ANIMATIONS
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .delay-1 { transition-delay: 0.15s; }
+    .delay-2 { transition-delay: 0.3s; }
+    .delay-3 { transition-delay: 0.45s; }
+
+    /* ==========================================================================
+       IMAGE PLACEHOLDERS
+       ========================================================================== */
+    .img-placeholder-container {
+      position: relative;
+      background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+      border: 1px solid rgba(197, 168, 128, 0.15);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      min-height: 250px;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    .img-placeholder-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 30% 20%, rgba(255,255,255,0.03) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .img-placeholder-container img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 2;
+      transition: opacity 0.4s ease;
+    }
+
+    /* Hiding image until src is populated */
+    .img-placeholder-container img:not([src]), 
+    .img-placeholder-container img[src=""], 
+    .img-placeholder-container img[src="#"] {
+      opacity: 0;
+      z-index: 1;
+    }
+
+    .placeholder-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      z-index: 1;
+      padding: 24px;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(28, 37, 65, 0.95) 0%, rgba(10, 17, 40, 0.95) 100%);
+    }
+
+    .placeholder-overlay i {
+      font-size: 3rem;
+      opacity: 0.75;
+      animation: pulseIcon 4s infinite ease-in-out;
+    }
+
+    .placeholder-overlay span {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      opacity: 0.9;
+    }
+
+    .placeholder-overlay p {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.4);
+      margin-top: 4px;
+    }
+
+    @keyframes pulseIcon {
+      0%, 100% { transform: scale(1); opacity: 0.6; }
+      50% { transform: scale(1.05); opacity: 0.85; }
+    }
+
+    /* Aspect Ratio Helpers */
+    .aspect-video { aspect-ratio: 16/9; }
+    .aspect-square { aspect-ratio: 1/1; }
+    .aspect-portrait { aspect-ratio: 4/5; }
+
+    /* ==========================================================================
+       BUTTONS
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.9rem 2rem;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 50px;
+      transition: var(--transition);
+      cursor: pointer;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--primary);
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(197, 168, 128, 0.25);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      border-color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-dark {
+      background-color: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--primary);
+      color: var(--white);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(10, 17, 40, 0.15);
+    }
+
+    /* ==========================================================================
+       1. NAVIGATION SECTION
+       ========================================================================== */
+    header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 90px;
+      z-index: 100;
+      transition: var(--transition);
+    }
+
+    header.sticky {
+      position: fixed;
+      height: 80px;
+      background-color: var(--primary);
+      box-shadow: var(--shadow-sm);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      animation: slideDown 0.4s ease-out;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-100%); }
+      to { transform: translateY(0); }
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 2.5rem;
+    }
+
+    .logo-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-crest {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent) 0%, #a78b63 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      border: 2px solid var(--white);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-main-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 0.5px;
+      line-height: 1.2;
+    }
+
+    .logo-subtitle {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2.25rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--font-sans);
+      text-decoration: none;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      transition: var(--transition);
+      position: relative;
+      padding: 6px 0;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--accent);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-links .active-link {
+      color: var(--accent);
+    }
+
+    .nav-links .active-link::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-cta .btn {
+      padding: 0.65rem 1.5rem;
+      font-size: 0.85rem;
+    }
+
+    /* Mobile Hamburger Menu Toggle */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 8px;
+      z-index: 105;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 25px;
+      height: 2px;
+      background-color: var(--white);
+      transition: var(--transition);
+    }
+
+    /* Mobile Navigation Drawer */
+    .mobile-nav-panel {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 320px;
+      height: 100vh;
+      background-color: var(--primary);
+      box-shadow: -10px 0 30px rgba(0,0,0,0.25);
+      z-index: 101;
+      display: flex;
+      flex-direction: column;
+      padding: 120px 2.5rem 40px;
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .mobile-nav-panel.open {
+      transform: translateX(-100%);
+    }
+
+    .mobile-links {
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+      list-style: none;
+      margin-bottom: 3rem;
+    }
+
+    .mobile-links a {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: var(--white);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .mobile-links a:hover {
+      color: var(--accent);
+      padding-left: 10px;
+    }
+
+    /* Toggle Animations */
+    .menu-toggle.active span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(7px, -8px);
+    }
+
+    @media (max-width: 1024px) {
+      .nav-links, .nav-cta {
+        display: none;
+      }
+      .menu-toggle {
+        display: flex;
+      }
+    }
+
+    /* ==========================================================================
+       2. HERO SECTION
+       ========================================================================== */
+    .hero {
+      position: relative;
+      background-color: var(--primary);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 140px 2.5rem 80px;
+      overflow: hidden;
+    }
+
+    /* Hero Background Decorative Elements */
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      right: -10%;
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(197, 168, 128, 0.05) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-container {
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4rem;
+      align-items: center;
+      z-index: 2;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-tagline-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: rgba(197, 168, 128, 0.1);
+      border: 1px solid rgba(197, 168, 128, 0.2);
+      padding: 6px 14px;
+      border-radius: 30px;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-content h1 {
+      font-size: 4rem;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+      font-weight: 800;
+    }
+
+    .hero-content h1 span {
+      display: block;
+      font-size: 1.8rem;
+      font-family: var(--font-sans);
+      color: var(--accent);
+      margin-top: 10px;
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+
+    .hero-content p {
+      font-size: 1.15rem;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 2.5rem;
+      max-width: 580px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-media {
+      position: relative;
+    }
+
+    .hero-frame {
+      position: relative;
+      border-radius: 20px;
+      padding: 12px;
+      background-color: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-frame::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: -15px;
+      width: 100px;
+      height: 100px;
+      border-left: 3px solid var(--accent);
+      border-bottom: 3px solid var(--accent);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-media .img-placeholder-container {
+      min-height: 520px;
+      border-radius: 12px;
+    }
+
+    @media (max-width: 1024px) {
+      .hero {
+        min-height: auto;
+        padding: 140px 1.5rem 60px;
+      }
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .hero-content h1 {
+        font-size: 3rem;
+      }
+      .hero-media .img-placeholder-container {
+        min-height: 380px;
+      }
+    }
+
+    /* ==========================================================================
+       3. ABOUT / LEGACY SECTION
+       ========================================================================== */
+    .about {
+      padding: 120px 2.5rem;
+      background-color: var(--white);
+    }
+
+    .about-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-media {
+      position: relative;
+    }
+
+    .about-media-badge {
+      position: absolute;
+      bottom: 25px;
+      right: -25px;
+      background-color: var(--primary);
+      border-left: 4px solid var(--accent);
+      padding: 24px;
+      border-radius: 4px;
+      box-shadow: var(--shadow-lg);
+      z-index: 5;
+      color: var(--white);
+      max-width: 250px;
+    }
+
+    .about-media-badge h4 {
+      color: var(--accent);
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    .about-media-badge p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.8rem;
+    }
+
+    .about-content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .about-text {
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 1.5rem;
+      border-top: 1px solid rgba(0,0,0,0.08);
+      padding-top: 2rem;
+    }
+
+    .stat-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stat-number {
+      font-family: var(--font-serif);
+      font-size: 2.75rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 2px;
+      display: flex;
+      align-items: baseline;
+    }
+
+    .stat-number span {
+      color: var(--accent);
+    }
+
+    .stat-label {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--neutral-gray);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 1024px) {
+      .about {
+        padding: 80px 1.5rem;
+      }
+      .about-container {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+      }
+      .about-media-badge {
+        right: 0;
+        bottom: -20px;
+      }
+      .stats-grid {
+        gap: 1rem;
+      }
+      .stat-number {
+        font-size: 2.25rem;
+      }
+    }
+
+    /* ==========================================================================
+       4. ACADEMICS / PROGRAMS SECTION
+       ========================================================================== */
+    .academics {
+      padding: 120px 2.5rem;
+      background-color: var(--neutral-light);
+    }
+
+    .academics-container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .academics-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 4.5rem;
+    }
+
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+    }
+
+    .program-card {
+      background-color: var(--white);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0,0,0,0.03);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .program-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background-color: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: var(--transition);
+    }
+
+    .program-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .program-card:hover::after {
+      transform: scaleX(1);
+    }
+
+    .program-icon {
+      width: 60px;
+      height: 60px;
+      background-color: rgba(197, 168, 128, 0.1);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .program-card:hover .program-icon {
+      background-color: var(--primary);
+      color: var(--accent);
+    }
+
+    .program-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .program-card p {
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .program-link {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition);
+    }
+
+    .program-link i {
+      transition: var(--transition);
+    }
+
+    .program-card:hover .program-link {
+      color: var(--accent);
+    }
+
+    .program-card:hover .program-link i {
+      transform: translateX(4px);
+    }
+
+    @media (max-width: 1200px) {
+      .programs-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .academics {
+        padding: 80px 1.5rem;
+      }
+      .programs-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       5. WHY CHOOSE US
+       ========================================================================== */
+    .why-us {
+      padding: 120px 2.5rem;
+      background-color: var(--white);
+    }
+
+    .why-us-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .why-us-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .why-card {
+      padding: 2rem;
+      background-color: var(--neutral-light);
+      border-radius: 12px;
+      border: 1px solid rgba(0,0,0,0.01);
+      transition: var(--transition);
+    }
+
+    .why-card:hover {
+      background-color: var(--white);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(197, 168, 128, 0.3);
+      transform: translateY(-4px);
+    }
+
+    .why-card-icon {
+      font-size: 1.8rem;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+    }
+
+    .why-card h4 {
+      font-size: 1.15rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .why-card p {
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 1024px) {
+      .why-us {
+        padding: 80px 1.5rem;
+      }
+      .why-us-container {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .why-us-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       6. CAMPUS LIFE / GALLERY SECTION
+       ========================================================================== */
+    .gallery {
+      padding: 120px 2.5rem;
+      background-color: var(--neutral-light);
+    }
+
+    .gallery-container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .gallery-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 4.5rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .gallery-item {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .gallery-item .img-placeholder-container {
+      min-height: 280px;
+    }
+
+    /* Overlay Zoom Hover for items */
+    .gallery-item .img-placeholder-container:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-caption {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1rem;
+      padding: 0 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .gallery-caption span {
+      font-size: 0.8rem;
+      color: var(--accent);
+      background-color: rgba(197,168,128,0.1);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 1024px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .gallery {
+        padding: 80px 1.5rem;
+      }
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ==========================================================================
+       7. TESTIMONIALS SECTION
+       ========================================================================== */
+    .testimonials {
+      padding: 120px 2.5rem;
+      background-color: var(--white);
+      position: relative;
+    }
+
+    .testimonials-container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .testimonials-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 4.5rem;
+    }
+
+    .testimonials-slider {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem;
+    }
+
+    .testimonial-card {
+      background-color: var(--neutral-light);
+      border-radius: 16px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0,0,0,0.02);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .testimonial-card::before {
+      content: '"';
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-family: var(--font-serif);
+      font-size: 5rem;
+      line-height: 1;
+      color: rgba(197, 168, 128, 0.15);
+      font-weight: 900;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      background-color: var(--white);
+      border-color: rgba(197,168,128,0.2);
+    }
+
+    .star-rating {
+      color: var(--accent);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .testimonial-text {
+      font-size: 1rem;
+      font-style: italic;
+      color: var(--neutral-dark);
+      margin-bottom: 2rem;
+      flex-grow: 1;
+      line-height: 1.7;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .author-avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      overflow: hidden;
+      background-color: var(--primary);
+    }
+
+    .author-avatar .img-placeholder-container {
+      width: 100%;
+      height: 100%;
+      min-height: auto;
+      border-radius: 50%;
+    }
+
+    .author-avatar .placeholder-overlay {
+      padding: 0;
+      gap: 0;
+    }
+
+    .author-avatar .placeholder-overlay i {
+      font-size: 1.1rem;
+    }
+
+    .author-avatar .placeholder-overlay span {
+      display: none;
+    }
+
+    .author-info h5 {
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .author-info span {
+      font-size: 0.8rem;
+      color: var(--neutral-gray);
+      font-weight: 600;
+    }
+
+    @media (max-width: 1024px) {
+      .testimonials-slider {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .testimonials {
+        padding: 80px 1.5rem;
+      }
+    }
+
+    /* ==========================================================================
+       8. PRINCIPAL'S MESSAGE
+       ========================================================================== */
+    .principal-section {
+      padding: 120px 2.5rem;
+      background-color: var(--neutral-light);
+    }
+
+    .principal-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .principal-image-wrap {
+      position: relative;
+    }
+
+    .principal-image-wrap::before {
+      content: '';
+      position: absolute;
+      top: -15px;
+      left: -15px;
+      right: 15px;
+      bottom: 15px;
+      border: 2px solid var(--accent);
+      border-radius: 16px;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .principal-image-wrap .img-placeholder-container {
+      z-index: 1;
+      min-height: 480px;
+    }
+
+    .principal-content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .principal-quote {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 500;
+      font-style: italic;
+      color: var(--primary);
+      line-height: 1.5;
+      margin-bottom: 2rem;
+      position: relative;
+      padding-left: 24px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .principal-text p {
+      font-size: 1.05rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+    }
+
+    .principal-signature {
+      margin-top: 1.5rem;
+    }
+
+    .principal-signature h5 {
+      font-family: var(--font-sans);
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .principal-signature p {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 1024px) {
+      .principal-section {
+        padding: 80px 1.5rem;
+      }
+      .principal-container {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+      }
+      .principal-image-wrap .img-placeholder-container {
+        min-height: 380px;
+      }
+    }
+
+    /* ==========================================================================
+       9. ADMISSIONS SECTION
+       ========================================================================== */
+    .admissions {
+      padding: 120px 2.5rem;
+      background-color: var(--primary);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .admissions::before {
+      content: '';
+      position: absolute;
+      bottom: -20%;
+      left: -10%;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(197, 168, 128, 0.04) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .admissions-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      z-index: 2;
+      position: relative;
+    }
+
+    .admissions-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 5rem;
+    }
+
+    .admissions-header h2 {
+      color: var(--white);
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 1000px;
+      margin: 0 auto 4rem;
+      padding: 20px 0;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background-color: rgba(255, 255, 255, 0.15);
+      transform: translateX(-50%);
+    }
+
+    .timeline-item {
+      position: relative;
+      width: 50%;
+      padding: 0 40px;
+      margin-bottom: 3.5rem;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      top: 6px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      border: 4px solid var(--primary);
+      z-index: 2;
+      box-shadow: 0 0 0 4px rgba(197, 168, 128, 0.25);
+    }
+
+    .timeline-left {
+      left: 0;
+      text-align: right;
+    }
+
+    .timeline-left::after {
+      right: -10px;
+    }
+
+    .timeline-right {
+      left: 50%;
+      text-align: left;
+    }
+
+    .timeline-right::after {
+      left: -10px;
+    }
+
+    .timeline-step {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 6px;
+    }
+
+    .timeline-content h4 {
+      color: var(--white);
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .timeline-content p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.95rem;
+    }
+
+    .admissions-actions {
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 768px) {
+      .admissions {
+        padding: 80px 1.5rem;
+      }
+      .timeline::before {
+        left: 20px;
+      }
+      .timeline-item {
+        width: 100%;
+        padding-left: 45px;
+        padding-right: 0;
+        text-align: left !important;
+      }
+      .timeline-left::after, .timeline-right::after {
+        left: 10px;
+      }
+      .timeline-right {
+        left: 0;
+      }
+    }
+
+    /* ==========================================================================
+       10. CONTACT, MAP, & FOOTER SECTION
+       ========================================================================== */
+    .contact-section {
+      padding: 120px 2.5rem 60px;
+      background-color: var(--white);
+    }
+
+    .contact-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 5rem;
+      margin-bottom: 80px;
+    }
+
+    .contact-details h3 {
+      font-size: 2.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .contact-icon {
+      width: 45px;
+      height: 45px;
+      background-color: var(--neutral-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-info-text h5 {
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+
+    .contact-info-text p, .contact-info-text a {
+      font-size: 0.95rem;
+      color: var(--neutral-gray);
+      text-decoration: none;
+    }
+
+    .contact-info-text a:hover {
+      color: var(--accent);
+    }
+
+    /* Contact Form Styling */
+    .contact-form-wrap {
+      background-color: var(--neutral-light);
+      padding: 3rem;
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0,0,0,0.01);
+    }
+
+    .form-title {
+      font-size: 1.6rem;
+      margin-bottom: 2rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(0,0,0,0.08);
+      background-color: var(--white);
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      color: var(--neutral-dark);
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(197, 168, 128, 0.15);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    /* Google Map Placeholder */
+    .map-placeholder-card {
+      position: relative;
+      height: 300px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      background-color: var(--neutral-light);
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .map-placeholder-card iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    .map-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(10, 17, 40, 0.85);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: var(--white);
+      transition: var(--transition);
+    }
+
+    .map-overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .map-overlay i {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .map-overlay h5 {
+      color: var(--white);
+      font-size: 1.15rem;
+      margin-bottom: 4px;
+    }
+
+    .map-overlay p {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 16px;
+    }
+
+    /* Footer Styling */
+    footer {
+      background-color: var(--primary);
+      color: rgba(255, 255, 255, 0.7);
+      padding: 80px 2.5rem 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      position: relative;
+    }
+
+    .footer-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr 0.8fr 1.2fr;
+      gap: 4rem;
+      margin-bottom: 60px;
+    }
+
+    .footer-brand h4 {
+      color: var(--white);
+      font-size: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-brand p {
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      text-decoration: none;
+      transition: var(--transition);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .social-icon:hover {
+      background-color: var(--accent);
+      color: var(--primary);
+      transform: translateY(-3px);
+    }
+
+    .footer-col h5 {
+      color: var(--white);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.6);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+      padding-left: 4px;
+    }
+
+    .newsletter-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .newsletter-input-group {
+      display: flex;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .newsletter-input {
+      flex-grow: 1;
+      padding: 12px;
+      background-color: rgba(255, 255, 255, 0.03);
+      border: none;
+      font-family: var(--font-sans);
+      color: var(--white);
+      font-size: 0.9rem;
+    }
+
+    .newsletter-input:focus {
+      outline: none;
+      background-color: rgba(255, 255, 255, 0.06);
+    }
+
+    .newsletter-btn {
+      background-color: var(--accent);
+      border: none;
+      padding: 0 20px;
+      color: var(--primary);
+      cursor: pointer;
+      font-weight: 700;
+      transition: var(--transition);
+    }
+
+    .newsletter-btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .footer-bottom {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-bottom-links a {
+      color: rgba(255, 255, 255, 0.45);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-bottom-links a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 1024px) {
+      .contact-container {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+      }
+      .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .contact-section {
+        padding: 80px 1.5rem 40px;
+      }
+      .contact-form-wrap {
+        padding: 2rem;
+      }
+      .footer-container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+      }
+    }
+
+    /* ==========================================================================
+       ADMISSION INQUIRY MODAL POPUP
+       ========================================================================== */
+    .inquiry-modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(10, 17, 40, 0.7);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+    }
+
+    .inquiry-modal.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .modal-box {
+      background-color: var(--white);
+      max-width: 600px;
+      width: 90%;
+      border-radius: 20px;
+      padding: 3rem;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+      transform: scale(0.9);
+      transition: var(--transition);
+    }
+
+    .inquiry-modal.open .modal-box {
+      transform: scale(1);
+    }
+
+    .close-modal {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      font-size: 1.5rem;
+      color: var(--neutral-gray);
+      cursor: pointer;
+      background: none;
+      border: none;
+      transition: var(--transition);
+    }
+
+    .close-modal:hover {
+      color: var(--primary);
+    }
+
+    .modal-header {
+      margin-bottom: 2rem;
+    }
+
+    .modal-header h3 {
+      font-size: 1.8rem;
+    }
+
+    .modal-header p {
+      font-size: 0.95rem;
+    }
+
+    .modal-box .form-group {
+      margin-bottom: 1.25rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-indicator"></div>
+
+  <!-- ==========================================================================
+     1. NAVIGATION HEADER
+     ========================================================================== -->
+  <header id="site-header">
+    <div class="nav-container">
+      <a href="#" class="logo-wrapper">
+        <div class="logo-crest">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main-title">Rajeshwari Devi College</span>
+          <span class="logo-subtitle">Kurmipatti, UP</span>
+        </div>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#" class="active-link">Home</a></li>
+        <li><a href="#about">About Legacy</a></li>
+        <li><a href="#academics">Programs</a></li>
+        <li><a href="#why-choose-us">Why Us</a></li>
+        <li><a href="#gallery">Campus Life</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#principal">Message</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="#admissions" class="btn btn-primary" onclick="openInquiryModal(event)">Admission Enquiry</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Panel -->
+  <nav class="mobile-nav-panel" id="mobile-nav-panel">
+    <ul class="mobile-links">
+      <li><a href="#" onclick="toggleMobileMenu()">Home</a></li>
+      <li><a href="#about" onclick="toggleMobileMenu()">About Legacy</a></li>
+      <li><a href="#academics" onclick="toggleMobileMenu()">Programs</a></li>
+      <li><a href="#why-choose-us" onclick="toggleMobileMenu()">Why Us</a></li>
+      <li><a href="#gallery" onclick="toggleMobileMenu()">Campus Life</a></li>
+      <li><a href="#testimonials" onclick="toggleMobileMenu()">Reviews</a></li>
+      <li><a href="#principal" onclick="toggleMobileMenu()">Message</a></li>
+      <li><a href="#contact" onclick="toggleMobileMenu()">Contact</a></li>
+    </ul>
+    <a href="#admissions" class="btn btn-primary" style="text-align: center;" onclick="toggleMobileMenu(); openInquiryModal(event)">Apply Online</a>
+  </nav>
+
+  <!-- ==========================================================================
+     2. HERO SECTION
+     ========================================================================== */ -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content reveal">
+        <div class="hero-tagline-badge">
+          <i class="fas fa-award"></i> Affiliated to DDU Gorakhpur University
+        </div>
+        <h1>
+          Empowering Minds,<br>Building Legacies
+          <span>राजेश्वरी देवी रामसुभग सिंह पी.जी. कॉलेज</span>
+        </h1>
+        <p>
+          Welcome to Kurmipatti's premier institute of higher education and academic discipline. Dedicated to nurturing scholarship, character, and holistic development in eastern Uttar Pradesh.
+        </p>
+        <div class="hero-actions">
+          <a href="#admissions" class="btn btn-primary">Admissions Open</a>
+          <a href="#contact" class="btn btn-secondary">Contact Campus</a>
+        </div>
+      </div>
+      
+      <div class="hero-media reveal delay-1">
+        <div class="hero-frame">
+          <div class="img-placeholder-container">
+            <!-- CLIENT WILL REPLACE THIS IMAGE -->
+            <img class="hero-image" alt="Grand Entrance Gate of Rajeshwari Devi PG College" src="assets/college gate hd.png" />
+            <div class="placeholder-overlay">
+              <i class="fas fa-university"></i>
+              <span>College Main Entrance Gate</span>
+              <p>Image dimensions recommendation: 1200 x 900 px</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     3. ABOUT / LEGACY SECTION
+     ========================================================================== -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-media reveal">
+        <div class="img-placeholder-container aspect-video">
+          <!-- CLIENT WILL REPLACE THIS IMAGE -->
+          <img class="about-image" alt="Rajeshwari Devi College Main Building and Campus Grounds" src="assets/degree college.jpeg" />
+          <div class="placeholder-overlay">
+            <i class="fas fa-school"></i>
+            <span>College Main Block & Grounds</span>
+            <p>Image dimensions recommendation: 1000 x 650 px</p>
+          </div>
+        </div>
+        
+        <div class="about-media-badge reveal delay-1">
+          <h4>Established Legacy</h4>
+          <p>Founded to provide accessible, top-quality higher education in Kurmi Patti, Deoria/Kushinagar region.</p>
+        </div>
+      </div>
+
+      <div class="about-content reveal delay-2">
+        <span class="section-tag">Our Legacy</span>
+        <h2 class="section-title">Nurturing Educational Excellence & Character</h2>
+        <p class="about-text">
+          Rajeshwari Devi Ramshubhagh Singh P.G. College, Kurmipatti, stands as a distinguished center of learning in Uttar Pradesh. Affiliated with the prestigious Deen Dayal Upadhyay Gorakhpur University, our institution is founded on the principles of rigorous academic instruction, intellectual freedom, and unwavering personal discipline.
+        </p>
+        <p class="about-text" style="margin-bottom: 0;">
+          We believe in creating a holistic ecosystem where learning extends beyond textbook curriculums. Through highly supportive mentorship, rich co-curricular activities, and state-of-the-art facilities, we prepare our scholars to lead with capability and confidence in their respective fields.
+        </p>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" data-target="2005">0</div>
+            <div class="stat-label">Year Established</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="1500">0</div>
+            <div class="stat-label">Active Scholars</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="45">0</div>
+            <div class="stat-label">Expert Faculty</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     4. ACADEMICS / PROGRAMS SECTION
+     ========================================================================== -->
+  <section class="academics" id="academics">
+    <div class="academics-container">
+      <div class="academics-header reveal">
+        <span class="section-tag">Academics</span>
+        <h2 class="section-title">Our Degree Programs</h2>
+        <p>We offer undergraduate and postgraduate curriculums in Humanities, Science, Commerce, and Arts designed to inspire critical thinking and specialized expertise.</p>
+      </div>
+
+      <div class="programs-grid">
+        <!-- B.A. Program -->
+        <div class="program-card reveal">
+          <div class="program-icon">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <h3>Bachelor of Arts (B.A.)</h3>
+          <p>A comprehensive three-year undergraduate program covering Literature, History, Sociology, Political Science, and language studies to foster analytical minds.</p>
+          <a href="#contact" class="program-link">View Syllabus <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- B.Sc. Program -->
+        <div class="program-card reveal delay-1">
+          <div class="program-icon">
+            <i class="fas fa-atom"></i>
+          </div>
+          <h3>Bachelor of Science (B.Sc.)</h3>
+          <p>A hands-on program in Physics, Chemistry, Mathematics, Botany, and Zoology utilizing our fully equipped modern scientific laboratories.</p>
+          <a href="#contact" class="program-link">View Syllabus <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- B.Com Program -->
+        <div class="program-card reveal delay-2">
+          <div class="program-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Bachelor of Commerce (B.Com.)</h3>
+          <p>Tailored curriculum in Business Administration, Accounting, Economics, and Financial Law, preparing students for professional careers in industry and banking.</p>
+          <a href="#contact" class="program-link">View Syllabus <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- P.G. Programs -->
+        <div class="program-card reveal delay-3">
+          <div class="program-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <h3>Post Graduate (M.A. & More)</h3>
+          <p>Advanced master degree programs designed to encourage academic research, seminar presentations, and deep conceptual expertise in core disciplines.</p>
+          <a href="#contact" class="program-link">View Syllabus <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     5. WHY CHOOSE US
+     ========================================================================== -->
+  <section class="why-us" id="why-choose-us">
+    <div class="why-us-container">
+      <div class="why-us-info reveal">
+        <span class="section-tag">Why Us</span>
+        <h2 class="section-title">The Region's Premier Hub for Education & Character</h2>
+        <p style="margin-bottom: 2rem;">
+          Our college has earned a reputation for combining scholastic rigor with personal discipline. Verified reviews and alumni testimonies speak to the unique advantages we offer in the Kurmi Patti and wider Uttar Pradesh region.
+        </p>
+        <a href="#admissions" class="btn btn-outline-dark" style="align-self: flex-start;">Admissions Guide</a>
+      </div>
+
+      <div class="why-us-grid">
+        <div class="why-card reveal">
+          <div class="why-card-icon"><i class="fas fa-users"></i></div>
+          <h4>Supportive Faculty</h4>
+          <p>Our educators work closely with students, providing personalized academic guidance and career mentoring.</p>
+        </div>
+
+        <div class="why-card reveal delay-1">
+          <div class="why-card-icon"><i class="fas fa-shield-alt"></i></div>
+          <h4>Disciplined Environment</h4>
+          <p>We uphold structural rules that foster professional ethics, focused study habits, and strong citizenship.</p>
+        </div>
+
+        <div class="why-card reveal delay-2">
+          <div class="why-card-icon"><i class="fas fa-tree"></i></div>
+          <h4>Large Play Ground</h4>
+          <p>Boasting the largest athletic ground in the local area, supporting physical training, sports, and regional meets.</p>
+        </div>
+
+        <div class="why-card reveal delay-3">
+          <div class="why-card-icon"><i class="fas fa-venus-mars"></i></div>
+          <h4>Empowering Girls' Education</h4>
+          <p>Renowned for offering an exceptionally safe, respectful, and highly encouraging learning ecosystem for female scholars.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     6. CAMPUS LIFE / GALLERY SECTION
+     ========================================================================== -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-container">
+      <div class="gallery-header reveal">
+        <span class="section-tag">Campus Tour</span>
+        <h2 class="section-title">Life at Rajeshwari Devi College</h2>
+        <p>A visual overview of our modern infrastructure, research labs, social spaces, and beautiful natural campus.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Gallery Item 1 -->
+        <div class="gallery-item reveal">
+          <div class="img-placeholder-container aspect-video">
+            <!-- CLIENT WILL REPLACE THIS IMAGE -->
+            <img class="campus-gallery-1" alt="Spacious campus main playground" src="" />
+            <div class="placeholder-overlay">
+              <i class="fas fa-futbol"></i>
+              <span>Main College Play Ground</span>
+              <p>Image Placeholder (1000 x 650)</p>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            Athletics Ground <span>Outdoors</span>
+          </div>
+        </div>
+
+        <!-- Gallery Item 2 -->
+        <div class="gallery-item reveal delay-1">
+          <div class="img-placeholder-container aspect-video">
+            <!-- CLIENT WILL REPLACE THIS IMAGE -->
+            <img class="campus-gallery-2" alt="Fully equipped modern science laboratory" src="" />
+            <div class="placeholder-overlay">
+              <i class="fas fa-microscope"></i>
+              <span>Modern Science Lab</span>
+              <p>Image Placeholder (1000 x 650)</p>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            Practical Laboratories <span>Research</span>
+          </div>
+        </div>
+
+        <!-- Gallery Item 3 -->
+        <div class="gallery-item reveal delay-2">
+          <div class="img-placeholder-container aspect-video">
+            <!-- CLIENT WILL REPLACE THIS IMAGE -->
+            <img class="campus-gallery-3" alt="Central administrative and reception block" src="" />
+            <div class="placeholder-overlay">
+              <i class="fas fa-building"></i>
+              <span>Administrative Block</span>
+              <p>Image Placeholder (1000 x 650)</p>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            Admin Office <span>Infrastructure</span>
+          </div>
+        </div>
+
+        <!-- Gallery Item 4 -->
+        <div class="gallery-item reveal">
+          <div class="img-placeholder-container aspect-video">
+            <!-- CLIENT WILL REPLACE THIS IMAGE -->
+            <img class="campus-gallery-4" alt="Quiet reference library and study hall" src="" />
+            <div class="placeholder-overlay">
+              <i class="fas fa-book"></i>
+              <span>Central Library & Reading Hall</span>
+              <p>Image Placeholder (1000 x 650)</p>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            College Library <span>Academics</span>
+          </div>
+        </div>
+
+        <!-- Gallery Item 5 -->
+        <div class="gallery-item reveal delay-1">
+          <div class="img-placeholder-container aspect-video">
+            <!-- CLIENT WILL REPLACE THIS IMAGE -->
+            <img class="campus-gallery-5" alt="Spacious classroom lectures and smart screens" src="" />
+            <div class="placeholder-overlay">
+              <i class="fas fa-desktop"></i>
+              <span>Smart Classrooms</span>
+              <p>Image Placeholder (1000 x 650)</p>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            Interactive Lecture Hall <span>Classrooms</span>
+          </div>
+        </div>
+
+        <!-- Gallery Item 6 -->
+        <div class="gallery-item reveal delay-2">
+          <div class="img-placeholder-container aspect-video">
+            <!-- CLIENT WILL REPLACE THIS IMAGE -->
+            <img class="campus-gallery-6" alt="Annual sports meet and cultural program assembly" src="" />
+            <div class="placeholder-overlay">
+              <i class="fas fa-trophy"></i>
+              <span>Annual Sports & Culture Meet</span>
+              <p>Image Placeholder (1000 x 650)</p>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            Student Assembly <span>Co-Curricular</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     7. TESTIMONIALS
+     ========================================================================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-container">
+      <div class="testimonials-header reveal">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our Community Says</h2>
+        <p>Read authentic feedback and reviews from students, parents, and local guides regarding our educational model.</p>
+      </div>
+
+      <div class="testimonials-slider">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card reveal">
+          <div class="star-rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "This college is affiliated with Deen Dayal Upadhyay University Gorakhpur. It provides excellent education degree choices such as B.A., B.Sc., B.Com., and more. It is truly the top choice in the Kurmi Patti, Uttar Pradesh region."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <div class="img-placeholder-container">
+                <!-- CLIENT WILL REPLACE THIS IMAGE -->
+                <img class="avatar-sahil" alt="Sahil Ali, Local Guide Reviewer" src="" />
+                <div class="placeholder-overlay"><i class="fas fa-user-circle"></i></div>
+              </div>
+            </div>
+            <div class="author-info">
+              <h5>Sahil Ali</h5>
+              <span>Local Guide & Alumnus</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card reveal delay-1">
+          <div class="star-rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "This college has the best infrastructure, featuring a large campus and the most spacious playground in this entire area. They support and encourage sports training parallel to academic lectures."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <div class="img-placeholder-container">
+                <!-- CLIENT WILL REPLACE THIS IMAGE -->
+                <img class="avatar-deepak" alt="Deepak Singh, Student Reviewer" src="" />
+                <div class="placeholder-overlay"><i class="fas fa-user-circle"></i></div>
+              </div>
+            </div>
+            <div class="author-info">
+              <h5>Deepak Singh</h5>
+              <span>Senior Degree Student</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card reveal delay-2">
+          <div class="star-rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "This is the best hub for education and discipline. The education faculty are very supportive. Additionally, it offers an excellent and highly secure place for study, specially for girls."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <div class="img-placeholder-container">
+                <!-- CLIENT WILL REPLACE THIS IMAGE -->
+                <img class="avatar-krishna" alt="Krishna Rao, Parent Reviewer" src="" />
+                <div class="placeholder-overlay"><i class="fas fa-user-circle"></i></div>
+              </div>
+            </div>
+            <div class="author-info">
+              <h5>Krishna Rao & Rai</h5>
+              <span>Local Guides & Parents</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     8. PRINCIPAL'S MESSAGE
+     ========================================================================== -->
+  <section class="principal-section" id="principal">
+    <div class="principal-container">
+      <div class="principal-image-wrap reveal">
+        <div class="img-placeholder-container aspect-portrait">
+          <!-- CLIENT WILL REPLACE THIS IMAGE -->
+          <img class="principal-photo" alt="Principal of Rajeshwari Devi College" src="" />
+          <div class="placeholder-overlay">
+            <i class="fas fa-user-tie"></i>
+            <span>Dr. Ram Sharan Singh</span>
+            <p>Principal (600 x 750 px)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="principal-content reveal delay-1">
+        <span class="section-tag">Principal's Address</span>
+        <h2 class="section-title">Message from the Principal</h2>
+        <div class="principal-quote">
+          "Education is not the learning of facts, but the training of the mind to think and the character to serve."
+        </div>
+        <div class="principal-text">
+          <p>
+            Welcome to Rajeshwari Devi Ramshubhagh Singh P.G. College. Since our inception, we have strived to build an institution that is synonymous with academic excellence and personal integrity. Our affiliation with DDU Gorakhpur University ensures that our students receive a robust and recognized curriculum.
+          </p>
+          <p>
+            We are particularly proud of our reputation as a safe, highly disciplined, and encouraging hub for higher learning. With special initiatives focusing on girls' academic empowerment and regional athletic success on our wide campus grounds, we are nurturing well-rounded graduates ready to uplift their families and community.
+          </p>
+        </div>
+        <div class="principal-signature">
+          <h5>Dr. Ram Sharan Singh</h5>
+          <p>Principal, M.A., Ph.D.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     9. ADMISSIONS SECTION
+     ========================================================================== -->
+  <section class="admissions" id="admissions">
+    <div class="admissions-container">
+      <div class="admissions-header reveal">
+        <span class="section-tag" style="color: var(--accent);">Enrollment</span>
+        <h2 class="section-title">Admission Process 2026-27</h2>
+        <p style="color: rgba(255, 255, 255, 0.7); max-width: 600px; margin: 0 auto;">Our application and registration window is currently active. Follow these simplified steps to secure your enrollment at our campus.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Step 1 -->
+        <div class="timeline-item timeline-left reveal">
+          <div class="timeline-step">Step 01</div>
+          <div class="timeline-content">
+            <h4>Online/Offline Inquiry</h4>
+            <p>Fill out our short digital admission query form or visit the college admin office in Kurmipatti to obtain the official prospectus.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-item timeline-right reveal delay-1">
+          <div class="timeline-step">Step 02</div>
+          <div class="timeline-content">
+            <h4>Document Submission</h4>
+            <p>Submit essential transcripts (10th/12th marksheets, Transfer Certificate, Aadhar Card, and recent photographs) to the admissions desk.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-item timeline-left reveal delay-2">
+          <div class="timeline-step">Step 03</div>
+          <div class="timeline-content">
+            <h4>Counseling & Merit Evaluation</h4>
+            <p>Attend document verification and brief guidance meetings with respective department heads to confirm subject streams.</p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-item timeline-right reveal delay-3">
+          <div class="timeline-step">Step 04</div>
+          <div class="timeline-content">
+            <h4>Fee Payment & Enrollment</h4>
+            <p>Complete the registration fee payment via online portal or challan to secure your student roll number and class schedule.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="admissions-actions reveal">
+        <button class="btn btn-primary" onclick="openInquiryModal(event)">Inquire Online Now</button>
+        <a href="#contact" class="btn btn-secondary" onclick="alert('Prospectus download will start once hosted. Please contact administration.')">Download Brochure</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     10. CONTACT & FOOTER SECTION
+     ========================================================================== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-container">
+      <div class="contact-details reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h3>Connect With Our Admissions Desk</h3>
+        <p style="margin-bottom: 2rem;">
+          Have questions about streams, fee structure, hostel guidelines, or girls' safety standards? Please reach out or drop by the campus. Our administrative staff will assist you promptly.
+        </p>
+
+        <ul class="contact-info-list">
+          <li class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-info-text">
+              <h5>College Campus Location</h5>
+              <p>HWGW+HF8, Kurmi Patti, Uttar Pradesh 274404</p>
+            </div>
+          </li>
+          <li class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-info-text">
+              <h5>Telephone Contacts</h5>
+              <p><a href="tel:+919876543210">+91 98765 43210</a> &nbsp;|&nbsp; <a href="tel:+919988776655">+91 99887 76655</a></p>
+            </div>
+          </li>
+          <li class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-info-text">
+              <h5>Office Email Address</h5>
+              <p><a href="mailto:info@rdcollegukurmipatti.org">info@rdcollegekurmipatti.org</a></p>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Map Placeholder Frame -->
+        <div class="map-placeholder-card">
+          <!-- Real map embed with center on the area coordinates (using placeholder fallback overlay for aesthetics) -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3565.4190472403755!2d83.9922222!3d26.6669444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3993e3d9370cb8b3%3A0xe54d909569fa157a!2zUmFqZXNod2FyaSBEZXZpIFJhbXNodWJoYWdoIFNpbmdoIFAuRy4gQ29sbGVnZQ!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-overlay" id="map-overlay">
+            <i class="fas fa-map-marked-alt"></i>
+            <h5>Interactive Campus Location Map</h5>
+            <p>Kurmi Patti, Uttar Pradesh 274404</p>
+            <button class="btn btn-primary" style="padding: 0.5rem 1.25rem; font-size: 0.8rem;" onclick="hideMapOverlay()">Unlock Live Map</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-wrap reveal delay-1">
+        <h4 class="form-title">Send An Inquiry Message</h4>
+        <form id="contact-form" onsubmit="handleContactSubmit(event)">
+          <div class="form-group">
+            <label for="contact-name">Full Name</label>
+            <input type="text" id="contact-name" class="form-control" placeholder="Enter student or parent name" required>
+          </div>
+
+          <div class="form-row" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1.5rem;">
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="contact-phone">Phone Number</label>
+              <input type="tel" id="contact-phone" class="form-control" placeholder="10-digit number" required>
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" class="form-control" placeholder="name@domain.com">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-program">Interested Program</label>
+            <select id="contact-program" class="form-control" required>
+              <option value="">Select Stream Option...</option>
+              <option value="BA">Bachelor of Arts (B.A.)</option>
+              <option value="BSC">Bachelor of Science (B.Sc.)</option>
+              <option value="BCOM">Bachelor of Commerce (B.Com.)</option>
+              <option value="PG">Post-Graduate Degree (M.A.)</option>
+              <option value="General">General Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">Your Message</label>
+            <textarea id="contact-message" class="form-control" placeholder="Write details about your query here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer Main -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h4>Rajeshwari Devi College</h4>
+          <p>
+            A premier hub for academic instruction and personal discipline in Kurmipatti, affiliated to Deen Dayal Upadhyay Gorakhpur University.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook Page"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube Channel"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter handle"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram handle"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#about">About Legacy</a></li>
+            <li><a href="#academics">Degree Programs</a></li>
+            <li><a href="#why-choose-us">Why Choose Us</a></li>
+            <li><a href="#gallery">Campus Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Admissions</h5>
+          <ul class="footer-links">
+            <li><a href="#admissions">Enrollment Steps</a></li>
+            <li><a href="#" onclick="openInquiryModal(event)">Inquiry Form</a></li>
+            <li><a href="#contact">Contact Helpdesk</a></li>
+            <li><a href="#" onclick="alert('Prospectus file will be attached by administrator.')">Prospectus (PDF)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Newsletter</h5>
+          <p style="font-size: 0.85rem; margin-bottom: 1rem; color: rgba(255,255,255,0.5);">Subscribe to get notice board alerts, exam schedules, and holiday announcements.</p>
+          <form class="newsletter-form" onsubmit="alert('Thank you for subscribing to college newsletter updates.'); this.reset(); return false;">
+            <div class="newsletter-input-group">
+              <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+              <button type="submit" class="newsletter-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Rajeshwari Devi Ramshubhagh Singh P.G. College, Kurmipatti, UP. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">DDU University Website</a>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ==========================================================================
+     INQUIRY MODAL ELEMENT
+     ========================================================================== -->
+  <div class="inquiry-modal" id="inquiry-modal-wrap">
+    <div class="modal-box">
+      <button class="close-modal" onclick="closeInquiryModal()">&times;</button>
+      <div class="modal-header">
+        <h3>Admission Query Desk</h3>
+        <p>Submit this short form. Our counselor will contact you within 24 hours.</p>
+      </div>
+      <form onsubmit="handleInquirySubmit(event)">
+        <div class="form-group">
+          <label for="modal-name">Student Full Name</label>
+          <input type="text" id="modal-name" class="form-control" required>
+        </div>
+        <div class="form-row" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1.25rem;">
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="modal-phone">Phone Number</label>
+            <input type="tel" id="modal-phone" class="form-control" required>
+          </div>
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="modal-class">Seeking Stream</label>
+            <select id="modal-class" class="form-control" required>
+              <option value="">Choose degree...</option>
+              <option value="BA">Bachelor of Arts (B.A.)</option>
+              <option value="BSC">Bachelor of Science (B.Sc.)</option>
+              <option value="BCOM">Bachelor of Commerce (B.Com.)</option>
+              <option value="PG">Post Graduate (M.A.)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="modal-location">City/Town of Residence</label>
+          <input type="text" id="modal-location" class="form-control" required placeholder="e.g. Kurmipatti, Deoria, Kushinagar">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Send Inquiry Request</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+     JAVASCRIPT LOGIC
+     ========================================================================== -->
+  <script>
+    // 1. Sticky Navigation & Scroll Progress Indicator
+    const header = document.getElementById('site-header');
+    const scrollIndicator = document.getElementById('scroll-indicator');
+
+    window.addEventListener('scroll', () => {
+      // Sticky header logic
+      if (window.scrollY > 50) {
+        header.classList.add('sticky');
+      } else {
+        header.classList.remove('sticky');
+      }
+
+      // Scroll progress indicator
+      const totalScroll = document.documentElement.scrollHeight - window.innerHeight;
+      if (totalScroll > 0) {
+        const scrolledPercentage = (window.scrollY / totalScroll) * 100;
+        scrollIndicator.style.width = scrolledPercentage + '%';
+      }
+    });
+
+    // 2. Mobile Hamburger Toggle Menu
+    const menuBtn = document.getElementById('menu-toggle-btn');
+    const mobilePanel = document.getElementById('mobile-nav-panel');
+
+    menuBtn.addEventListener('click', toggleMobileMenu);
+
+    function toggleMobileMenu() {
+      menuBtn.classList.toggle('active');
+      mobilePanel.classList.toggle('open');
+      document.body.classList.toggle('no-scroll');
+    }
+
+    // 3. Scroll-Triggered Reveal Animations
+    const reveals = document.querySelectorAll('.reveal');
+
+    function checkReveal() {
+      const windowHeight = window.innerHeight;
+      reveals.forEach(element => {
+        const elementTop = element.getBoundingClientRect().top;
+        const revealPoint = 100; // Trigger threshold
+
+        if (elementTop < windowHeight - revealPoint) {
+          element.classList.add('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', checkReveal);
+    window.addEventListener('load', checkReveal); // Run once on page load
+
+    // 4. Statistics Counting Animation (Runs once when visible)
+    const statsSection = document.querySelector('.stats-grid');
+    const statsNumbers = document.querySelectorAll('.stat-number');
+    let hasCounted = false;
+
+    function countStats() {
+      if (hasCounted || !statsSection) return;
+
+      const sectionPos = statsSection.getBoundingClientRect().top;
+      const screenHeight = window.innerHeight;
+
+      if (sectionPos < screenHeight - 50) {
+        hasCounted = true;
+        statsNumbers.forEach(stat => {
+          const target = +stat.getAttribute('data-target');
+          const duration = 2000; // Animation duration in milliseconds
+          const stepTime = Math.abs(Math.floor(duration / target));
+          let current = 0;
+          
+          // Adjust steps for large numbers
+          const increment = target > 200 ? Math.ceil(target / 100) : 1;
+
+          const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+              stat.innerHTML = target.toLocaleString() + (target === 1500 ? '+' : (target === 45 ? '+' : ''));
+              clearInterval(timer);
+            } else {
+              stat.innerHTML = current.toLocaleString();
+            }
+          }, Math.max(stepTime, 15));
+        });
+      }
+    }
+
+    window.addEventListener('scroll', countStats);
+
+    // 5. Hide Map Overlay
+    function hideMapOverlay() {
+      const overlay = document.getElementById('map-overlay');
+      overlay.classList.add('hidden');
+    }
+
+    // 6. Modal Inquiry Management
+    const modalWrap = document.getElementById('inquiry-modal-wrap');
+
+    function openInquiryModal(event) {
+      event.preventDefault();
+      modalWrap.classList.add('open');
+      document.body.classList.add('no-scroll');
+    }
+
+    function closeInquiryModal() {
+      modalWrap.classList.remove('open');
+      document.body.classList.remove('no-scroll');
+    }
+
+    modalWrap.addEventListener('click', (event) => {
+      if (event.target === modalWrap) {
+        closeInquiryModal();
+      }
+    });
+
+    // 7. Form Handlers
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      alert('Thank you for contacting the admissions desk. Our administrative team will reach out to you shortly.');
+      document.getElementById('contact-form').reset();
+    }
+
+    function handleInquirySubmit(event) {
+      event.preventDefault();
+      alert('Your inquiry sheet has been successfully received. We will contact you within 24 hours.');
+      closeInquiryModal();
+    }
+  </script>
+</body>
+</html>
