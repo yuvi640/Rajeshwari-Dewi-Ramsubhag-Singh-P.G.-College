@@ -1,0 +1,10 @@
+# Exclude local web servers from Vercel deployment
+server.js
+server.ps1
+
+# Exclude zip and other files
+college-site.zip
+live_url.txt
+.git
+.gitignore
+.vercelignore
